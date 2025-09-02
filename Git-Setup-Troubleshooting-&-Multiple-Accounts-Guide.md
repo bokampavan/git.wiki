@@ -41,18 +41,18 @@ Edit SSH config:
     nano ~/.ssh/config
 
 Add:
+```text
     # GitHub account B
     Host github.com-githubB
         HostName github.com
         User git
         IdentityFile ~/.ssh/id_ed25519_githubB
-
+```
     # GitLab
     Host gitlab.com
         HostName gitlab.com
         User git
         IdentityFile ~/.ssh/id_ed25519_gitlab
-
 ---
 
 ## 📌 Section 5: Clone Using Custom Host
