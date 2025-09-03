@@ -1,9 +1,3 @@
-# 🔖 Verifying That a Tag Points to the Correct Commit
-
-Here’s how you can check that the tag you created really points to the commit you intended:
-
----
-
 ## 1. List All Tags
 Run the command:
 
